@@ -1,0 +1,13 @@
+[
+  {
+    "rule": "repeated_failed_logins",
+    "severity": "medium",
+    "source_ip": "198.51.100.25",
+    "username": "casey",
+    "failure_count": 5,
+    "window_seconds": 300,
+    "first_seen": "2026-01-15T09:10:00+00:00",
+    "last_seen": "2026-01-15T09:11:20+00:00",
+    "assessment": "Possible password guessing; analyst review required"
+  }
+]

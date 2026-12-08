@@ -2,6 +2,8 @@
 
 ## Projects
 
+- [SOC Failed-Login Detector](./soc-failed-login-detector/) - Python detection and analyst triage using synthetic authentication logs; built and tested on Kali Linux.
+
 - [Cyber AI Agent](./cyber-ai-agent/) — Analyze suspicious messages, URLs, and security logs. Includes a local web app and optional AI summaries.
 
 ## Hands-on Training

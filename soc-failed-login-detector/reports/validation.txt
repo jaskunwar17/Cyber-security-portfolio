@@ -1,0 +1,13 @@
+test_burst_alerts_once (test_detector.DetectorTests.test_burst_alerts_once) ... ok
+test_example_has_one_alert (test_detector.DetectorTests.test_example_has_one_alert) ... ok
+test_inclusive_five_minute_boundary (test_detector.DetectorTests.test_inclusive_five_minute_boundary) ... ok
+test_invalid_timestamp_rejected (test_detector.DetectorTests.test_invalid_timestamp_rejected) ... ok
+test_new_burst_after_window_expires (test_detector.DetectorTests.test_new_burst_after_window_expires) ... ok
+test_separate_users_and_sources (test_detector.DetectorTests.test_separate_users_and_sources) ... ok
+test_successes_do_not_count (test_detector.DetectorTests.test_successes_do_not_count) ... ok
+test_unordered_input (test_detector.DetectorTests.test_unordered_input) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
