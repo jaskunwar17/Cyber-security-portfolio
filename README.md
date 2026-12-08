@@ -6,4 +6,5 @@
 
 ## Hands-on Training
 
-- [TryHackMe and CyberDefenders labs](./labs/) - Completion evidence for introductory security and OSINT labs.
+- [TryHackMe, CyberDefenders and Hack The Box labs](./labs/) - Completion evidence for introductory security and OSINT labs.
+

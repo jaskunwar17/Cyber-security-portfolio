@@ -26,3 +26,20 @@ The TryHackMe screenshots were captured on 11 September 2026; Intel101 was captu
 
 ### Intel101
 ![Intel101 showing all four questions complete](cyberdefenders/intel101.png)
+
+## Additional completion evidence
+
+### Hack The Box Academy - Intro to Academy
+Screenshot captured on 26 September 2026, displaying the module-completed message.
+
+![Intro to Academy completion screen](hack-the-box/intro-to-academy.png)
+
+### Hack The Box Academy - Learning Process
+Screenshot captured on 26 September 2026, displaying the module-completed message.
+
+![Learning Process completion screen](hack-the-box/learning-process.png)
+
+### TryHackMe - Bypass Really Simple Security
+The profile screenshot captured on 24 July 2026 lists this room under Completed rooms, alongside Offensive Security Intro. This is profile evidence rather than a dedicated room completion screen.
+
+![TryHackMe profile with Bypass Really Simple Security in completed rooms](tryhackme/completed-rooms-profile.png)
