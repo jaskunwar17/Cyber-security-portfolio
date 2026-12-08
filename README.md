@@ -8,3 +8,7 @@
 
 - [TryHackMe, CyberDefenders and Hack The Box labs](./labs/) - Completion evidence for introductory security and OSINT labs.
 
+
+## Selected Coursework
+
+- [Cybersecurity case studies](./coursework/) - SOC log analysis, container and infrastructure scanning, and simulated vulnerability assessment.

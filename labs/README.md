@@ -43,3 +43,21 @@ Screenshot captured on 26 September 2026, displaying the module-completed messag
 The profile screenshot captured on 24 July 2026 lists this room under Completed rooms, alongside Offensive Security Intro. This is profile evidence rather than a dedicated room completion screen.
 
 ![TryHackMe profile with Bypass Really Simple Security in completed rooms](tryhackme/completed-rooms-profile.png)
+
+## Additional evidence recovered from coursework
+
+### TryHackMe - OhSINT
+A saved badge screen from my OSINT lab report shows the OhSINT room completion badge.
+
+![OhSINT completion badge](tryhackme/ohsint-badge.png)
+
+### KC7 - How to play KC7
+A saved mission-completion screen from my security-investigation lab report.
+
+![How to play KC7 mission complete](kc7/how-to-play-kc7.png)
+
+### KC7 - A Rap Beef: An Intro to Security Investigations
+A saved mission-completion screen from my security-investigation lab report.
+
+![A Rap Beef security investigations mission complete](kc7/a-rap-beef-security-investigations.png)
+
